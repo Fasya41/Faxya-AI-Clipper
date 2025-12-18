@@ -1,0 +1,7 @@
+streamlit
+openai-whisper
+google-generativeai
+ffmpeg-python
+torch
+opencv-python
+numpy
